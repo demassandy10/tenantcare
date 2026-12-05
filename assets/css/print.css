@@ -1,0 +1,22 @@
+@page { size: A4 landscape; margin: 10mm; }
+.print-actions { margin-block: 0.5rem; }
+.tabel-laporan { min-width: 64rem; }
+
+@media print {
+    body { color: #111; background: #fff; font-size: 9pt; }
+    .content { display: block; padding: 0; }
+    .print-actions, .sidebar, .topbar, nav { display: none !important; }
+    h1 { font-size: 17pt; }
+    h2 { margin-top: 0.55rem; }
+    .panel { overflow: visible; padding: 0; border: 0; margin-block: 0.6rem; }
+    .stats { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+    .stat { padding: 0.2rem 0.5rem; }
+    .stat dd { font-size: 11pt; }
+    .table-scroll { overflow: visible; }
+    table, .tabel-laporan { width: 100%; min-width: 0; table-layout: fixed; font-size: 8pt; }
+    thead { display: table-header-group; }
+    tr { break-inside: avoid; }
+    td, th { padding: 0.25rem; color: #111; background: #fff; overflow-wrap: anywhere; }
+    .tabel-laporan th:first-child { width: 4%; }
+    .tabel-laporan th:nth-child(7) { width: 14%; }
+}

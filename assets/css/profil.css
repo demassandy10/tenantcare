@@ -1,0 +1,6 @@
+.izin-profil { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0; list-style: none; }
+.kolom-kata-sandi { display: grid; align-content: start; gap: 0.35rem; }
+.kolom-kata-sandi .row-actions { flex-wrap: nowrap; }
+.kolom-kata-sandi input { width: 100%; }
+#indikator-password { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-block: 0.5rem; }
+#kekuatan-password { width: min(100%, 11rem); }

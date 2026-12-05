@@ -1,0 +1,12 @@
+DirectoryIndex index.php
+Options -Indexes
+
+RewriteEngine On
+RewriteRule ^(?:config|database|docs|includes|modules|tenantcare-deploy|\.git|\.agents|\.codex|\.aws)(?:/|$) errors/403.php [END,NC]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^.+$ errors/404.php [END]
+
+<FilesMatch "(?i)(?:^\.|\.(?:sql|md|bak|old|orig|save|dump|zip|7z|gz|tar|local\.php)$|~$)">
+    Require all denied
+</FilesMatch>

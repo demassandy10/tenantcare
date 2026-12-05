@@ -1,0 +1,110 @@
+:root {
+    color-scheme: light;
+    --navy: #132643;
+    --blue: #2158ba;
+    --background: #f1f4f8;
+    --surface: #fff;
+    --muted: #526179;
+    --border: #bec9d9;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 1rem;
+    background: var(--background);
+    color: var(--navy);
+    font: 1rem/1.5 system-ui, sans-serif;
+}
+
+.auth-card {
+    width: min(100%, 28rem);
+    padding: clamp(1.25rem, 5vw, 2.5rem);
+    border: 1px solid #dce4ef;
+    border-radius: 1rem;
+    background: var(--surface);
+    box-shadow: 0 1rem 2.5rem #13264312;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--blue);
+    font-size: 1.125rem;
+    font-weight: 750;
+    text-decoration: none;
+}
+
+h1 {
+    margin: 0.75rem 0 1.25rem;
+    font-size: clamp(1.5rem, 5vw, 2rem);
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+form, .field { display: grid; gap: 0.5rem; }
+form { gap: 1rem; }
+label { font-weight: 600; }
+
+input, button {
+    min-height: 2.75rem;
+    border-radius: 0.5rem;
+    font: inherit;
+}
+
+input {
+    width: 100%;
+    min-width: 0;
+    padding: 0.625rem 0.75rem;
+    border: 1px solid var(--border);
+    color: inherit;
+}
+
+button { cursor: pointer; }
+
+.password-field {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.toggle {
+    padding: 0.5rem;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--blue);
+    font-size: 0.875rem;
+}
+
+.primary {
+    margin-top: 0.25rem;
+    border: 0;
+    background: var(--blue);
+    color: var(--surface);
+    font-weight: 650;
+}
+
+.primary:hover { background: #194695; }
+
+:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
+}
+
+.error {
+    padding: 0.75rem;
+    border: 1px solid #f0b9b9;
+    border-radius: 0.5rem;
+    background: #fff0f0;
+    color: #8c2323;
+}
+
+footer {
+    margin-top: 1.5rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+}

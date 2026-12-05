@@ -1,0 +1,13 @@
+# Konfigurasi lokal dan rahasia
+.env
+.env.*
+!.env.example
+/config/*.local.php
+/tenantcare-deploy/
+
+# Berkas lokal editor dan sistem operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
