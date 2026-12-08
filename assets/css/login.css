@@ -1,11 +1,11 @@
 :root {
     color-scheme: light;
-    --navy: #132643;
-    --blue: #2158ba;
-    --background: #f1f4f8;
+    --navy: #27241f;
+    --blue: #534027;
+    --background: #eee8de;
     --surface: #fff;
-    --muted: #526179;
-    --border: #bec9d9;
+    --muted: #62584d;
+    --border: #b8a68e;
 }
 
 * { box-sizing: border-box; }
@@ -24,10 +24,10 @@ body {
 .auth-card {
     width: min(100%, 28rem);
     padding: clamp(1.25rem, 5vw, 2.5rem);
-    border: 1px solid #dce4ef;
+    border: 1px solid #d8cabc;
     border-radius: 1rem;
     background: var(--surface);
-    box-shadow: 0 1rem 2.5rem #13264312;
+    box-shadow: 0 1rem 2.5rem #27241f12;
 }
 
 .brand {
@@ -88,7 +88,7 @@ button { cursor: pointer; }
     font-weight: 650;
 }
 
-.primary:hover { background: #194695; }
+.primary:hover { background: #362a1e; }
 
 :focus-visible {
     outline: 2px solid var(--blue);

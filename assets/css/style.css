@@ -1,56 +1,119 @@
-:root {
-    color-scheme: light;
-    --background: #f1f4f8;
-    --surface: #ffffff;
-    --text: #132643;
-    --muted: #526179;
-    --accent: #2158ba;
-    --border: #dce4ef;
-}
-
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    min-height: 100vh;
+.entry-page {
+    --navy: #27241f;
+    --blue: #534027;
+    --background: #eee8de;
+    --surface: #fffcf6;
+    --border: #b8a68e;
+    background: radial-gradient(ellipse at 15% 10%, #faf6ef, var(--background) 70%);
+    color: var(--navy);
     display: grid;
     place-items: center;
-    padding: 1rem;
-    background: var(--background);
-    color: var(--text);
-    font: 1rem/1.6 system-ui, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    padding: clamp(.75rem, 4vw, 4rem);
+    font: 1rem/1.55 system-ui, sans-serif;
 }
-
-.welcome {
-    width: min(100%, 42rem);
-    padding: clamp(1.5rem, 5vw, 3rem);
+.entry-page *, .entry-page *::before, .entry-page *::after { box-sizing: border-box; }
+.entry-shell {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    width: min(100%, 68rem);
+    overflow: hidden;
+    border: 1px solid #b8a68e;
+    border-radius: .25rem;
+    box-shadow: 0 1.5rem 4rem #32271a21;
     background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 1.25rem;
 }
-
-.brand {
-    display: flex;
+.entry-shell .auth-card, .welcome-copy {
+    align-self: center;
+    width: 100%;
+    padding: clamp(1.5rem, 5vw, 4.75rem);
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+.entry-shell .brand {
+    display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
-    color: var(--accent);
-    font-weight: 750;
+    gap: .7rem;
+    font: 400 1.65rem Georgia, serif;
+    letter-spacing: .035em;
+    color: var(--navy);
 }
-
-h1 {
-    margin: 1.5rem 0 0;
-    font-size: clamp(2rem, 6vw, 3.25rem);
-    line-height: 1.1;
+.entry-shell h1 {
+    max-width: 12ch;
+    margin: 1.65rem 0 1.5rem;
+    font: 400 clamp(2.4rem, 5.2vw, 4.6rem)/.99 Georgia, serif;
+    letter-spacing: -.04em;
 }
-
-p {
-    color: var(--muted);
+.entry-shell .auth-card input,
+.entry-shell .auth-card button { border-radius: .25rem; }
+.entry-shell .auth-card input { background: #fffdf8; }
+.entry-shell .primary:hover { background: #27241f; }
+.entry-visual {
+    display: grid;
+    align-content: center;
+    overflow: hidden;
+    min-height: 38rem;
+    background: radial-gradient(ellipse at 54% 18%, #574332, #211c18 68%);
+    color: #f3e8d5;
+    padding: clamp(1.5rem, 4vw, 3.25rem);
 }
-
-a:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 4px;
+.building-pattern {
+    position: relative;
+    display: grid;
+    place-items: end center;
+    min-height: 19rem;
+    isolation: isolate;
+    border-bottom: 1px solid #b59363;
+    background: repeating-linear-gradient(90deg, transparent 0 16.35%, #b5936340 16.35% 16.65%);
 }
-
+.building-pattern::before,
+.building-pattern::after {
+    content: "";
+    grid-area: 1 / 1;
+    box-sizing: border-box;
+    border: 1px solid #b59363;
+    border-bottom: 0;
+    border-radius: 50% 50% 0 0 / 45% 45% 0 0;
+}
+.building-pattern::before {
+    width: 78%;
+    height: 95%;
+    background: linear-gradient(90deg, #352a21, #ad895c 50%, #352a21);
+}
+.building-pattern::after {
+    width: 56%;
+    height: 82%;
+    background: radial-gradient(ellipse at center 90%, #f3c785, #765432 55%, #292019 90%);
+    box-shadow: 0 0 0 .6rem #241e19a6;
+}
+.entry-steps {
+    display: grid;
+    gap: .45rem;
+    padding-left: 1.5rem;
+    margin: 1.65rem 0 0;
+}
+.entry-steps li { padding-left: .3rem; }
+.entry-steps li::marker { color: #e4bb82; }
+.welcome-copy p { max-width: 34ch; }
+.entry-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: .75rem;
+    padding: .7rem 1rem;
+    border-radius: .3rem;
+    background: var(--blue);
+    color: #fff;
+    font-weight: 650;
+    text-decoration: none;
+}
+.entry-link:hover { background: var(--navy); }
+.entry-page :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+@media (max-width: 44rem) {
+    .entry-shell { grid-template-columns: 1fr; }
+    .entry-visual { order: 1; min-height: 0; }
+    .building-pattern { min-height: 10rem; }
+    .entry-steps { margin-top: 1rem; }
+}

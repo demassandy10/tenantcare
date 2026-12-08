@@ -29,7 +29,7 @@ function ringkasanDashboard(string $judul, array $jumlah): void
     <?php
 }
 ?>
-<header class="page-heading">
+<header class="page-heading dashboard-heading">
     <div>
         <h1>Dashboard</h1>
         <p>Selamat datang, <?= e($pengguna['nama_lengkap']) ?>.</p>

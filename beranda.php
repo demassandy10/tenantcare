@@ -11,17 +11,18 @@ $appName = htmlspecialchars($config['name'], ENT_QUOTES, 'UTF-8');
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= $appName ?> | Pengaduan Penghuni</title>
-    <link rel="icon" href="assets/icons/tenantcare.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/icons/selahuni.svg" type="image/svg+xml">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
-    <main class="welcome">
-        <header class="brand"><img src="assets/icons/tenantcare.svg" width="32" height="32" alt=""><?= $appName ?></header>
-        <section aria-labelledby="page-title">
-            <h1 id="page-title">Pengaduan penghuni apartemen</h1>
-            <p>TenantCare membantu penghuni menyampaikan pengaduan kepada pengelola dan memantau penyelesaiannya.</p>
-            <p><a href="login.php">Masuk ke TenantCare</a></p>
+<body class="entry-page">
+    <main class="entry-shell entry-home">
+        <section class="welcome-copy" aria-labelledby="page-title">
+            <div class="brand"><img src="assets/icons/selahuni.svg" width="36" height="36" alt=""><?= $appName ?></div>
+            <h1 id="page-title">Ruang pengaduan penghuni</h1>
+            <p>Sampaikan masalah di apartemen kepada pengelola dan lihat perkembangan penanganannya.</p>
+            <a class="entry-link" href="login.php">Masuk ke SelaHuni <span aria-hidden="true">?</span></a>
         </section>
+        <div class="entry-visual" aria-hidden="true"><div class="building-pattern"></div></div>
     </main>
 </body>
 </html>

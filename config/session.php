@@ -11,7 +11,7 @@ $configSesi = pengaturanTenantCare();
 if (PHP_SAPI !== 'cli' && $configSesi['environment'] === 'production' && !$https) {
     $kodeError = 403;
     $judulError = 'HTTPS diperlukan';
-    $pesanError = 'Buka TenantCare melalui alamat HTTPS yang diberikan pengelola.';
+    $pesanError = 'Buka SelaHuni melalui alamat HTTPS yang diberikan pengelola.';
     require __DIR__ . '/../errors/view.php';
     exit;
 }

@@ -9,7 +9,7 @@ if (!defined('TENANTCARE_DASHBOARD')) {
 ?>
 <aside id="sidebar" class="sidebar">
     <a class="brand" href="dashboard.php">
-        <img src="assets/icons/tenantcare.svg" width="28" height="28" alt="">
+        <img src="assets/icons/selahuni.svg" width="28" height="28" alt="">
         <?= e($config['name']) ?>
     </a>
     <nav aria-label="Navigasi utama">

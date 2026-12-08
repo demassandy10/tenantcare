@@ -1,11 +1,11 @@
-# TenantCare
+# SelaHuni
 
-TenantCare adalah proyek akhir UAS Pemrograman Web 2 dengan judul **Rancangan Aplikasi Sistem Informasi Complaint Tenant Berbasis Web**. Aplikasi ini dirancang untuk membantu penghuni apartemen menyampaikan pengaduan kepada pengelola dan memantau penyelesaiannya oleh petugas.
+SelaHuni adalah proyek akhir UAS Pemrograman Web 2 dengan judul **Rancangan Aplikasi Sistem Informasi Complaint Tenant Berbasis Web**. Aplikasi ini dirancang untuk membantu penghuni apartemen menyampaikan pengaduan kepada pengelola dan memantau penyelesaiannya oleh petugas.
 
 ## Teknologi
 
 - PHP Native, HTML5, CSS3 Native, dan Vanilla JavaScript.
-- MySQL atau MariaDB melalui PDO dengan database `db_tenantcare`.
+- MySQL atau MariaDB melalui PDO dengan database sesuai konfigurasi instalasi.
 - XAMPP atau Laragon sebagai server lokal dan Visual Studio Code sebagai editor.
 
 ## Struktur folder
@@ -45,7 +45,7 @@ tenantcare/
 └── README.md
 ```
 
-`index.php` adalah halaman default di Apache dan mengarahkan pengguna ke login atau dashboard sesuai sesi. `beranda.php` menampilkan informasi publik TenantCare. `includes/` berisi fungsi autentikasi dan CSRF yang dapat dipakai kembali. `database/` menyimpan skema dan data awal.
+`index.php` adalah halaman default di Apache dan mengarahkan pengguna ke login atau dashboard sesuai sesi. `beranda.php` menampilkan informasi publik SelaHuni. `includes/` berisi fungsi autentikasi dan CSRF yang dapat dipakai kembali. `database/` menyimpan skema dan data awal.
 
 ## Menjalankan di XAMPP
 

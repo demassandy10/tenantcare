@@ -22,8 +22,8 @@ set_exception_handler(static function (Throwable $e): void {
     header('Cache-Control: no-store');
     header('Content-Type: text/html; charset=UTF-8');
     echo '<!doctype html><html lang="id"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-        . '<title>500 | TenantCare</title><body><main><h1>500 · Layanan sementara tidak tersedia</h1>'
-        . '<p>Silakan coba lagi dalam beberapa saat.</p><p><a href="index.php">Kembali ke TenantCare</a></p></main></body></html>';
+        . '<title>500 | SelaHuni</title><body><main><h1>500 · Layanan sementara tidak tersedia</h1>'
+        . '<p>Silakan coba lagi dalam beberapa saat.</p><p><a href="index.php">Kembali ke SelaHuni</a></p></main></body></html>';
 });
 
 function pengaturanTenantCare(): array

@@ -181,11 +181,11 @@ function tampilCetakLaporan(array $config, array $pengguna, array $filter, array
     <!doctype html>
     <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Laporan Pengaduan <?= e($config['name']) ?></title>
-    <link rel="icon" href="<?= e(urlTenantCare('assets/icons/tenantcare.svg')) ?>" type="image/svg+xml">
+    <link rel="icon" href="<?= e(urlTenantCare('assets/icons/selahuni.svg')) ?>" type="image/svg+xml">
     <link rel="stylesheet" href="assets/css/dashboard.css"><link rel="stylesheet" href="assets/css/print.css">
     <script src="assets/js/laporan.js" defer></script></head>
     <body><main class="content">
-        <header><img src="assets/icons/tenantcare.svg" width="32" height="32" alt="">
+        <header><img src="assets/icons/selahuni.svg" width="32" height="32" alt="">
             <h1>Laporan Pengaduan <?= e($config['name']) ?></h1>
             <p><?= e(deskripsiPeriode($filter)) ?> · WIB</p>
             <p>Disiapkan <?= e(waktuJakarta()->format('Y-m-d H:i:s')) ?> WIB oleh <?= e($pengguna['nama_lengkap']) ?>.</p>
