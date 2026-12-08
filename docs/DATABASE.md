@@ -1,6 +1,6 @@
-# Database TenantCare
+# Database SelaHuni
 
-`db_tenantcare` menyimpan akun, hak akses, unit apartemen, pengaduan, tanggapan dan log aktivitas. Kesembilan tabel menggunakan InnoDB, `utf8mb4`, dan kolasi `utf8mb4_unicode_ci`.
+`selahuni` menyimpan akun, hak akses, unit apartemen, pengaduan, tanggapan dan log aktivitas. Kesembilan tabel menggunakan InnoDB, `utf8mb4`, dan kolasi `utf8mb4_unicode_ci`.
 
 ## Tabel dan kolom
 
@@ -201,13 +201,13 @@ Semua akun di atas khusus pengembangan dan pengujian. Database menyimpan hasil `
 
 1. Jalankan Apache dan MySQL dari XAMPP Control Panel.
 2. Buka `http://localhost/phpmyadmin/` dan pilih tab **Import** dari halaman utama phpMyAdmin.
-3. Pilih `database/tenantcare.sql`, gunakan format SQL dan encoding UTF-8, lalu jalankan impor.
-4. Buka `db_tenantcare` dan periksa bahwa sembilan tabel tampil.
+3. Pilih `database/selahuni.sql`, gunakan format SQL dan encoding UTF-8, lalu jalankan impor.
+4. Buka `selahuni` dan periksa bahwa sembilan tabel tampil.
 
 Gunakan skrip ini sekali pada instalasi baru atau database kosong. Jika sembilan tabel sudah tersedia, database sudah diinisialisasi. Untuk akun hosting tanpa izin membuat database, buat atau pilih database kosong dari panel hosting, sesuaikan nama di pengaturan koneksi, dan impor salinan SQL setelah menghapus perintah `CREATE DATABASE` dan `USE` dari salinan tersebut.
 
 ## Koneksi PDO
 
-`config/database.php` menyediakan fungsi `koneksiDatabase()`. Default lokal di `config/database.example.php` adalah `localhost:3306`, database `db_tenantcare`, dan pengguna `root` dengan password kosong. Untuk konfigurasi lain, salin file contoh menjadi `config/database.local.php`, lalu sesuaikan nilai `host`, `port`, `database`, `username`, dan `password`. File lokal ini diabaikan oleh Git.
+`config/database.php` menyediakan fungsi `koneksiDatabase()`. Default lokal di `config/database.example.php` adalah `localhost:3306`, database `selahuni`, dan pengguna `root` dengan password kosong. Untuk konfigurasi lain, salin file contoh menjadi `config/database.local.php`, lalu sesuaikan nilai `host`, `port`, `database`, `username`, dan `password`. File lokal ini diabaikan oleh Git.
 
 PDO memakai `utf8mb4`, mode exception, hasil asosiatif, dan prepared statement native. Kegagalan membuat koneksi menghasilkan pesan umum. Pada hosting, gunakan akun database khusus dengan hak yang dibutuhkan. Jalankan server bawaan PHP hanya di loopback untuk pengembangan lokal. Pada hosting, pastikan file SQL dan konfigurasi lokal tidak dapat diunduh lewat HTTP.

@@ -1,8 +1,8 @@
-# Penanganan Pengaduan TenantCare
+# Penanganan Pengaduan SelaHuni
 
 ## Cara menggunakan
 
-1. Jalankan Apache dan MySQL di XAMPP, lalu buka `http://localhost/tenantcare/`.
+1. Jalankan Apache dan MySQL di XAMPP, lalu buka `http://localhost/selahuni/`.
 2. Tenant mengajukan pengaduan dari **Buat Pengaduan** dan membuka detail melalui **Pengaduan Saya**.
 3. Administrator membuka **Data Pengaduan** dan memilih **Tugaskan Petugas**, **Ganti Petugas**, atau **Tolak Pengaduan** pada detail sesuai status. Pilihan penugasan hanya memuat Petugas aktif dan jumlah tugas aktifnya.
 4. Petugas membuka **Tugas Pengaduan**, memulai penanganan, memberi tanggapan selama Diproses, lalu menyelesaikan dengan tanggapan akhir. Tugas aktif diurutkan berdasarkan prioritas tertinggi, lalu waktu pengajuan terlama.

@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-if (!defined('TENANTCARE_RBAC_MANAGE')) {
+if (!defined('SELAHUNI_RBAC_MANAGE')) {
     http_response_code(403);
     exit;
 }

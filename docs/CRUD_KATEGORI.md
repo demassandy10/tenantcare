@@ -1,8 +1,8 @@
-# Kategori Pengaduan TenantCare
+# Kategori Pengaduan SelaHuni
 
 ## Cara menggunakan
 
-Nyalakan Apache dan MySQL di XAMPP, masuk sebagai Administrator, lalu pilih **Kategori Pengaduan** di sidebar atau buka `http://localhost/tenantcare/kategori.php`. Cari kategori berdasarkan nama. Daftar menampilkan paling banyak 10 kategori per halaman.
+Nyalakan Apache dan MySQL di XAMPP, masuk sebagai Administrator, lalu pilih **Kategori Pengaduan** di sidebar atau buka `http://localhost/selahuni/kategori.php`. Cari kategori berdasarkan nama. Daftar menampilkan paling banyak 10 kategori per halaman.
 
 | Operasi | Izin | Perilaku |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ Keempat izin dimiliki Administrator pada konfigurasi awal. Server memeriksa izin
 - `modules/kategori/view.php` merender daftar, detail, formulir, dan konfirmasi.
 - Layout, CSS manajemen, dan JavaScript modal hapus digunakan bersama Data Pengguna dan Data Unit Hunian.
 
-Data diambil dari `kategori` dan `pengaduan` pada `db_tenantcare`. RBAC memakai tabel pengguna, role, dan permission yang sudah tersedia. Mutasi tercatat di `log_aktivitas`. Skema database tidak memerlukan perubahan.
+Data diambil dari `kategori` dan `pengaduan` pada `selahuni`. RBAC memakai tabel pengguna, role, dan permission yang sudah tersedia. Mutasi tercatat di `log_aktivitas`. Skema database tidak memerlukan perubahan.
 
 ## Hasil pengujian
 

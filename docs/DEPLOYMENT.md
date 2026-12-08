@@ -1,9 +1,9 @@
-# Paket deployment TenantCare
+# Paket deployment SelaHuni
 
-Paket lokal tersedia di `tenantcare-deploy/`. Hanya isi folder `public/` yang dipasang pada document root aplikasi. Folder `database/`, `private-example/`, dan panduan berada di luar document root. Paket memuat mode production secara default. Source pengembangan dan database XAMPP tetap terpisah.
+Paket lokal tersedia di `selahuni-deploy/`. Hanya isi folder `public/` yang dipasang pada document root aplikasi. Folder `database/`, `private-example/`, dan panduan berada di luar document root. Paket memuat mode production secara default. Source pengembangan dan database XAMPP tetap terpisah.
 
 ```text
-tenantcare-deploy/
+selahuni-deploy/
 ├── public/                 # .htaccess, halaman PHP, config runtime, includes, modules, errors, assets
 ├── private-example/        # production.example.php dengan nilai kosong
 ├── database/
@@ -23,7 +23,7 @@ tenantcare-deploy/
 
 ## XAMPP lokal
 
-Jalankan Apache dan MySQL, buka `http://localhost/tenantcare/`, dan gunakan `db_tenantcare`. Untuk instalasi lokal baru, impor `database/tenantcare.sql` ke database kosong. Ikuti README untuk pengembangan. Gunakan Apache ketika menguji proteksi akses file, karena server bawaan PHP tidak membaca `.htaccess`.
+Jalankan Apache dan MySQL, buka `http://localhost/selahuni/`, dan gunakan `selahuni`. Untuk instalasi lokal baru, impor `database/selahuni.sql` ke database kosong. Ikuti README untuk pengembangan. Gunakan Apache ketika menguji proteksi akses file, karena server bawaan PHP tidak membaca `.htaccess`.
 
 ## Hosting dan backup
 

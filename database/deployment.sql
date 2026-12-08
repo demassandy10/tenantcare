@@ -137,7 +137,7 @@ CREATE TABLE log_aktivitas (
 START TRANSACTION;
 
 INSERT INTO roles (id_role, nama_role, deskripsi) VALUES
-    (1, 'Administrator', 'Mengelola sistem TenantCare'),
+    (1, 'Administrator', 'Mengelola sistem SelaHuni'),
     (2, 'Petugas', 'Menangani pengaduan yang ditugaskan'),
     (3, 'Tenant', 'Melaporkan dan memantau pengaduan sendiri');
 

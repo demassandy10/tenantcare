@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-if (!defined('TENANTCARE_LAPORAN')) {
+if (!defined('SELAHUNI_LAPORAN')) {
     http_response_code(403);
     exit;
 }
@@ -181,7 +181,7 @@ function tampilCetakLaporan(array $config, array $pengguna, array $filter, array
     <!doctype html>
     <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Laporan Pengaduan <?= e($config['name']) ?></title>
-    <link rel="icon" href="<?= e(urlTenantCare('assets/icons/selahuni.svg')) ?>" type="image/svg+xml">
+    <link rel="icon" href="<?= e(urlSelaHuni('assets/icons/selahuni.svg')) ?>" type="image/svg+xml">
     <link rel="stylesheet" href="assets/css/dashboard.css"><link rel="stylesheet" href="assets/css/print.css">
     <script src="assets/js/laporan.js" defer></script></head>
     <body><main class="content">

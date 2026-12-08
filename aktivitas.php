@@ -6,8 +6,8 @@ require_once __DIR__ . '/includes/csrf.php';
 require_once __DIR__ . '/includes/rbac.php';
 require_once __DIR__ . '/includes/filter.php';
 
-define('TENANTCARE_DASHBOARD', true);
-define('TENANTCARE_LOG', true);
+define('SELAHUNI_DASHBOARD', true);
+define('SELAHUNI_LOG', true);
 require_once __DIR__ . '/includes/layout.php';
 require_once __DIR__ . '/modules/aktivitas/data.php';
 require_once __DIR__ . '/modules/aktivitas/view.php';

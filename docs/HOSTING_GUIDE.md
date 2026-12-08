@@ -9,12 +9,12 @@
 
 | Pengaturan environment | Contoh fungsi |
 | --- | --- |
-| `TENANTCARE_ENV` | `production` |
-| `TENANTCARE_BASE_URL` | `/` pada domain atau subdomain. `/tenantcare/` jika terpasang di subfolder tersebut. |
-| `TENANTCARE_DB_HOST` dan `TENANTCARE_DB_PORT` | Host dan port dari panel, port biasanya `3306`. |
-| `TENANTCARE_DB_DATABASE` | Nama database hasil panel, termasuk prefix jika ada. |
-| `TENANTCARE_DB_USERNAME` dan `TENANTCARE_DB_PASSWORD` | Kredensial database khusus dari panel. |
-| `TENANTCARE_CONFIG` | Alternatif konfigurasi berupa path absolut file PHP privat di luar document root. Salin `private-example/production.example.php`, isi, dan atur variabel ini dari panel. |
+| `SELAHUNI_ENV` | `production` |
+| `SELAHUNI_BASE_URL` | `/` pada domain atau subdomain. `/selahuni/` jika terpasang di subfolder tersebut. |
+| `SELAHUNI_DB_HOST` dan `SELAHUNI_DB_PORT` | Host dan port dari panel, port biasanya `3306`. |
+| `SELAHUNI_DB_DATABASE` | Nama database hasil panel, termasuk prefix jika ada. |
+| `SELAHUNI_DB_USERNAME` dan `SELAHUNI_DB_PASSWORD` | Kredensial database khusus dari panel. |
+| `SELAHUNI_CONFIG` | Alternatif konfigurasi berupa path absolut file PHP privat di luar document root. Salin `private-example/production.example.php`, isi, dan atur variabel ini dari panel. |
 
 Variabel environment individual memiliki prioritas di atas file privat. `BASE_URL` adalah path URL publik, sementara domain atau subdomain ditentukan oleh konfigurasi hosting. Biarkan nilai kosong hanya bila path dapat dideteksi dari Apache. Production tidak memakai preset akun database lokal.
 

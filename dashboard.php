@@ -19,7 +19,7 @@ try {
 }
 requirePermission($permissions, 'dashboard.view');
 
-define('TENANTCARE_DASHBOARD', true);
+define('SELAHUNI_DASHBOARD', true);
 require_once __DIR__ . '/includes/layout.php';
 require_once __DIR__ . '/modules/dashboard/data.php';
 
@@ -28,7 +28,7 @@ try {
     $data = dataDashboard($db, $pengguna, $permissions);
     $laporan = hasPermission($permissions, 'laporan.view') && cakupanPengaduan($permissions) !== null;
     if ($laporan) {
-        define('TENANTCARE_LAPORAN', true);
+        define('SELAHUNI_LAPORAN', true);
         require_once __DIR__ . '/includes/filter.php';
         require_once __DIR__ . '/modules/laporan/data.php';
         require_once __DIR__ . '/modules/laporan/view.php';

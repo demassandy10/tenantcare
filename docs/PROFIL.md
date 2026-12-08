@@ -1,8 +1,8 @@
-# Profil dan Keamanan Akun TenantCare
+# Profil dan Keamanan Akun SelaHuni
 
 ## Cara menggunakan
 
-Masuk melalui `http://localhost/tenantcare/`, lalu pilih **Profil Saya** di sidebar atau di menu akun navbar. Profil menampilkan inisial nama, informasi kontak, waktu pembuatan dan pembaruan akun, role dan deskripsinya, status akun, serta daftar izin dari database. Tenant yang terhubung ke unit juga melihat nomor unit, blok, dan lantai.
+Masuk melalui `http://localhost/selahuni/`, lalu pilih **Profil Saya** di sidebar atau di menu akun navbar. Profil menampilkan inisial nama, informasi kontak, waktu pembuatan dan pembaruan akun, role dan deskripsinya, status akun, serta daftar izin dari database. Tenant yang terhubung ke unit juga melihat nomor unit, blok, dan lantai.
 
 Seluruh akun yang telah login dapat membaca profil sendiri. **Edit profil** dan **Ubah Password** tersedia jika akun memiliki `profil.update`. Ini berlaku pada Administrator, Petugas, Tenant, dan role tambahan.
 
@@ -26,7 +26,7 @@ Perubahan dan audit tersimpan bersama dalam transaksi. Setelah berhasil, server 
 - `modules/profil/data.php` membaca akun, menjalankan mutasi, dan mencatat audit. `modules/profil/view.php` merender profil dan formulir.
 - `includes/validasi-akun.php` berbagi aturan dengan CRUD Data Pengguna. `includes/batas-percobaan.php` berbagi mekanisme pembatas dengan login.
 - `assets/css/profil.css` dan `assets/js/profil.js` mengatur formulir dan kontrol password. Dropdown navbar memakai layout dan aset dashboard.
-- Data berasal dari `users`, `roles`, `unit`, `permissions`, dan `role_permissions` pada `db_tenantcare`. `log_aktivitas` menyimpan perubahan profil, username, email, dan password tanpa menyimpan nilai password atau kontak.
+- Data berasal dari `users`, `roles`, `unit`, `permissions`, dan `role_permissions` pada `selahuni`. `log_aktivitas` menyimpan perubahan profil, username, email, dan password tanpa menyimpan nilai password atau kontak.
 
 ## Pengujian
 

@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-if (!defined('TENANTCARE_PENGADUAN')) {
+if (!defined('SELAHUNI_PENGADUAN')) {
     http_response_code(403);
     exit;
 }

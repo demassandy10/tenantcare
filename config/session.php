@@ -6,8 +6,8 @@ require_once __DIR__ . '/runtime.php';
 ini_set('session.use_strict_mode', '1');
 ini_set('session.use_only_cookies', '1');
 
-$https = httpsTenantCare();
-$configSesi = pengaturanTenantCare();
+$https = httpsSelaHuni();
+$configSesi = pengaturanSelaHuni();
 if (PHP_SAPI !== 'cli' && $configSesi['environment'] === 'production' && !$https) {
     $kodeError = 403;
     $judulError = 'HTTPS diperlukan';
@@ -18,7 +18,7 @@ if (PHP_SAPI !== 'cli' && $configSesi['environment'] === 'production' && !$https
 header('X-Content-Type-Options: nosniff');
 header('Referrer-Policy: same-origin');
 
-session_name('TENANTCARESESSID');
+session_name('SELAHUNISESSID');
 session_set_cookie_params([
     'path' => $configSesi['base_url'],
     'secure' => $https,

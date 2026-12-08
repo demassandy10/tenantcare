@@ -1,6 +1,6 @@
-# Dashboard TenantCare
+# Dashboard SelaHuni
 
-Nyalakan Apache dan MySQL di XAMPP, buka `http://localhost/tenantcare/`, lalu masuk menggunakan akun demo. Dashboard memakai data `db_tenantcare` melalui PDO. [Akun demo dan alur login](AUTHENTICATION.md)
+Nyalakan Apache dan MySQL di XAMPP, buka `http://localhost/selahuni/`, lalu masuk menggunakan akun demo. Dashboard memakai data `selahuni` melalui PDO. [Akun demo dan alur login](AUTHENTICATION.md)
 
 ## Isi dashboard
 

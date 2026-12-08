@@ -1,8 +1,8 @@
-# RBAC Dinamis TenantCare
+# RBAC Dinamis SelaHuni
 
 ## Cara menggunakan
 
-Jalankan Apache dan MySQL di XAMPP, lalu masuk di `http://localhost/tenantcare/` sebagai Administrator.
+Jalankan Apache dan MySQL di XAMPP, lalu masuk di `http://localhost/selahuni/` sebagai Administrator.
 
 1. Buka **Manajemen Role** di sidebar. Tambahkan nama role dan deskripsi opsional.
 2. Pilih **Atur Hak Akses** pada baris role atau buka **Hak Akses** dan pilih role. Gunakan pencarian, pilihan per modul, atau pilihan massal untuk checkbox yang dapat diubah, lalu simpan.

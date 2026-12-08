@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-if (!defined('TENANTCARE_KATEGORI')) {
+if (!defined('SELAHUNI_KATEGORI')) {
     http_response_code(403);
     exit;
 }

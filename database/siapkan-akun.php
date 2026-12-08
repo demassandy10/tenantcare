@@ -31,12 +31,12 @@ try {
         $sql = str_replace(array_map(static fn (int $i): string => '__HASH_DEMO_' . $i . '__', range(1, 6)), $hash, $template);
     } else {
         $sql = "INSERT INTO users (id_role,nama_lengkap,username,email,password)\n"
-            . "SELECT id_role,'Pengelola TenantCare','pengelola','pengelola@tenantcare.example','" . $hash[0]
+            . "SELECT id_role,'Pengelola SelaHuni','pengelola','pengelola@selahuni.example','" . $hash[0]
             . "' FROM roles WHERE nama_role='Administrator';\n";
     }
 
-    $sqlFile = $folder . DIRECTORY_SEPARATOR . 'tenantcare-' . $mode . '-privat.sql';
-    $akunFile = $folder . DIRECTORY_SEPARATOR . 'tenantcare-' . $mode . '-akun.txt';
+    $sqlFile = $folder . DIRECTORY_SEPARATOR . 'selahuni-' . $mode . '-privat.sql';
+    $akunFile = $folder . DIRECTORY_SEPARATOR . 'selahuni-' . $mode . '-akun.txt';
     if (file_exists($sqlFile) || file_exists($akunFile)) {
         throw new RuntimeException('File keluaran sudah ada. Pilih direktori privat lain.');
     }

@@ -2,7 +2,7 @@ DirectoryIndex index.php
 Options -Indexes
 
 RewriteEngine On
-RewriteRule ^(?:config|database|docs|includes|modules|tenantcare-deploy|\.git|\.agents|\.codex|\.aws)(?:/|$) errors/403.php [END,NC]
+RewriteRule ^(?:config|database|docs|includes|modules|selahuni-deploy|\.git|\.agents|\.codex|\.aws)(?:/|$) errors/403.php [END,NC]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^.+$ errors/404.php [END]

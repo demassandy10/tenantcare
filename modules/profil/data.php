@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-if (!defined('TENANTCARE_PROFIL')) {
+if (!defined('SELAHUNI_PROFIL')) {
     http_response_code(403);
     exit;
 }

@@ -11,7 +11,7 @@ SelaHuni adalah proyek akhir UAS Pemrograman Web 2 dengan judul **Rancangan Apli
 ## Struktur folder
 
 ```text
-tenantcare/
+selahuni/
 ├── assets/
 │   ├── css/                # style.css, login.css, dashboard.css, users.css
 │   ├── icons/
@@ -21,7 +21,7 @@ tenantcare/
 │   ├── database.php
 │   ├── database.example.php
 │   └── session.php
-├── database/tenantcare.sql
+├── database/selahuni.sql
 ├── docs/
 ├── includes/               # autentikasi, RBAC, dan layout
 ├── modules/                # dashboard, pengguna, unit, kategori, dan pengaduan
@@ -49,9 +49,9 @@ tenantcare/
 
 ## Menjalankan di XAMPP
 
-1. Letakkan folder proyek di `C:\xampp\htdocs\tenantcare`.
+1. Letakkan folder proyek di `C:\xampp\htdocs\selahuni`.
 2. Jalankan Apache dan MySQL melalui XAMPP Control Panel.
-3. Buka `http://localhost/tenantcare/` atau `http://localhost/tenantcare/login.php`. Jika Apache memakai port khusus, tambahkan port tersebut pada alamat.
+3. Buka `http://localhost/selahuni/` atau `http://localhost/selahuni/login.php`. Jika Apache memakai port khusus, tambahkan port tersebut pada alamat.
 
 Halaman publik `beranda.php` dapat dibuka dengan MySQL dalam keadaan mati. Untuk menjalankan lewat server bawaan PHP di loopback, jalankan perintah berikut dari folder proyek, lalu buka `http://127.0.0.1:8000/`.
 
@@ -87,8 +87,8 @@ Tahap 13 memverifikasi empat CRUD utama, autentikasi tiga role, RBAC dinamis, da
 
 ## Menyiapkan database
 
-Jalankan MySQL di XAMPP dan impor `database/tenantcare.sql` sekali melalui tab **Import** di phpMyAdmin pada instalasi baru atau database kosong. Untuk mengganti pengaturan koneksi, salin `config/database.example.php` menjadi `config/database.local.php` dan sesuaikan nilainya. Lihat [dokumentasi database](docs/DATABASE.md) untuk ERD, pemetaan izin, akun demo, dan langkah konfigurasi.
+Jalankan MySQL di XAMPP dan impor `database/selahuni.sql` sekali melalui tab **Import** di phpMyAdmin pada instalasi baru atau database kosong. Untuk mengganti pengaturan koneksi, salin `config/database.example.php` menjadi `config/database.local.php` dan sesuaikan nilainya. Lihat [dokumentasi database](docs/DATABASE.md) untuk ERD, pemetaan izin, akun demo, dan langkah konfigurasi.
 
 ## Menyiapkan hosting
 
-Paket lokal `tenantcare-deploy/` memisahkan runtime publik, SQL impor, serta contoh konfigurasi privat. Ikuti [panduan deployment](docs/DEPLOYMENT.md), [panduan hosting](docs/HOSTING_GUIDE.md), dan [checklist pasca-deploy](docs/DEPLOYMENT_CHECKLIST.md). Pengujian pada penyedia hosting belum dilakukan.
+Paket lokal `selahuni-deploy/` memisahkan runtime publik, SQL impor, serta contoh konfigurasi privat. Ikuti [panduan deployment](docs/DEPLOYMENT.md), [panduan hosting](docs/HOSTING_GUIDE.md), dan [checklist pasca-deploy](docs/DEPLOYMENT_CHECKLIST.md). Pengujian pada penyedia hosting belum dilakukan.

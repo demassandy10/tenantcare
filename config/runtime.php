@@ -6,13 +6,13 @@ ini_set('display_startup_errors', '0');
 ini_set('log_errors', '1');
 
 set_exception_handler(static function (Throwable $e): void {
-    error_log('TenantCare: kesalahan internal (' . get_class($e) . ').');
+    error_log('SelaHuni: kesalahan internal (' . get_class($e) . ').');
     if (PHP_SAPI === 'cli') {
-        fwrite(STDERR, "TenantCare: konfigurasi atau operasi tidak tersedia.\n");
+        fwrite(STDERR, "SelaHuni: konfigurasi atau operasi tidak tersedia.\n");
         exit(1);
     }
     try {
-        pengaturanTenantCare();
+        pengaturanSelaHuni();
         require __DIR__ . '/../errors/500.php';
         return;
     } catch (Throwable) {
@@ -26,7 +26,7 @@ set_exception_handler(static function (Throwable $e): void {
         . '<p>Silakan coba lagi dalam beberapa saat.</p><p><a href="index.php">Kembali ke SelaHuni</a></p></main></body></html>';
 });
 
-function pengaturanTenantCare(): array
+function pengaturanSelaHuni(): array
 {
     static $config = null;
     if ($config !== null) {
@@ -34,7 +34,7 @@ function pengaturanTenantCare(): array
     }
 
     $privat = [];
-    $lokasi = getenv('TENANTCARE_CONFIG');
+    $lokasi = getenv('SELAHUNI_CONFIG');
     if ($lokasi !== false && $lokasi !== '') {
         $file = realpath($lokasi);
         $root = realpath($_SERVER['DOCUMENT_ROOT'] ?? '') ?: '';
@@ -53,11 +53,11 @@ function pengaturanTenantCare(): array
 
     $mode = __DIR__ . '/deployment-mode.php';
     $defaultEnv = is_file($mode) ? require $mode : 'local';
-    $environment = envTenantCare('TENANTCARE_ENV', $privat['environment'] ?? $defaultEnv);
+    $environment = envSelaHuni('SELAHUNI_ENV', $privat['environment'] ?? $defaultEnv);
     if (!in_array($environment, ['local', 'production'], true)) {
         throw new RuntimeException('Environment tidak valid.');
     }
-    $base = envTenantCare('TENANTCARE_BASE_URL', $privat['base_url'] ?? '');
+    $base = envSelaHuni('SELAHUNI_BASE_URL', $privat['base_url'] ?? '');
     if ($base === '') {
         $script = str_replace('\\', '/', $_SERVER['SCRIPT_NAME'] ?? '/');
         $base = dirname($script);
@@ -73,18 +73,18 @@ function pengaturanTenantCare(): array
     return $config = ['environment' => $environment, 'base_url' => rtrim($base, '/') . '/', 'database' => $privat['database'] ?? []];
 }
 
-function envTenantCare(string $nama, string $default = ''): string
+function envSelaHuni(string $nama, string $default = ''): string
 {
     $nilai = getenv($nama);
     return $nilai === false ? $default : $nilai;
 }
 
-function urlTenantCare(string $rute = ''): string
+function urlSelaHuni(string $rute = ''): string
 {
-    return pengaturanTenantCare()['base_url'] . $rute;
+    return pengaturanSelaHuni()['base_url'] . $rute;
 }
 
-function httpsTenantCare(): bool
+function httpsSelaHuni(): bool
 {
     return isset($_SERVER['HTTPS']) && in_array(strtolower((string) $_SERVER['HTTPS']), ['on', '1'], true);
 }

@@ -1,8 +1,8 @@
-# Data Unit Hunian TenantCare
+# Data Unit Hunian SelaHuni
 
 ## Cara menggunakan
 
-Nyalakan Apache dan MySQL di XAMPP, masuk dengan akun Administrator, lalu pilih **Data Unit Hunian** di sidebar atau buka `http://localhost/tenantcare/unit.php`. Cari berdasarkan nomor unit, gunakan filter blok, lantai, atau status hunian, kemudian pilih tindakan yang tersedia. Daftar menampilkan maksimal 10 unit per halaman. Kartu statistik mencakup seluruh unit.
+Nyalakan Apache dan MySQL di XAMPP, masuk dengan akun Administrator, lalu pilih **Data Unit Hunian** di sidebar atau buka `http://localhost/selahuni/unit.php`. Cari berdasarkan nomor unit, gunakan filter blok, lantai, atau status hunian, kemudian pilih tindakan yang tersedia. Daftar menampilkan maksimal 10 unit per halaman. Kartu statistik mencakup seluruh unit.
 
 ## Operasi dan izin
 
@@ -31,7 +31,7 @@ Keempat izin dimiliki Administrator pada konfigurasi awal. Setiap rute memeriksa
 - `modules/unit/view.php` merender tabel, detail, dan formulir.
 - Layout bersama, CSS manajemen, dan `assets/js/konfirmasi-hapus.js` dipakai oleh Data Unit Hunian dan Data Pengguna.
 
-Modul memakai `unit`, `users`, `roles`, `role_permissions`, `permissions`, `pengaduan`, dan `log_aktivitas` dalam `db_tenantcare`. Skema database tidak memerlukan perubahan.
+Modul memakai `unit`, `users`, `roles`, `role_permissions`, `permissions`, `pengaduan`, dan `log_aktivitas` dalam `selahuni`. Skema database tidak memerlukan perubahan.
 
 ## Hasil pengujian
 

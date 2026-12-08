@@ -3,7 +3,7 @@
 .env.*
 !.env.example
 /config/*.local.php
-/tenantcare-deploy/
+/selahuni-deploy/
 
 # Berkas lokal editor dan sistem operasi
 .vscode/

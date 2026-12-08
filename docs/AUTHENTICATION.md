@@ -1,9 +1,9 @@
-# Autentikasi TenantCare
+# Autentikasi SelaHuni
 
 ## Menjalankan di XAMPP
 
-1. Nyalakan Apache dan MySQL di XAMPP Control Panel. Konfigurasi lokal default memakai MariaDB di `localhost:3306` dengan database `db_tenantcare`.
-2. Buka `http://localhost/tenantcare/` atau `http://localhost/tenantcare/login.php`.
+1. Nyalakan Apache dan MySQL di XAMPP Control Panel. Konfigurasi lokal default memakai MariaDB di `localhost:3306` dengan database `selahuni`.
+2. Buka `http://localhost/selahuni/` atau `http://localhost/selahuni/login.php`.
 3. Masuk dengan salah satu akun demo. Periksa nama dan role pada dashboard sementara, pilih **Keluar**, lalu buka kembali `dashboard.php` untuk memeriksa bahwa sesi sudah berakhir.
 
 Lihat panduan database jika perlu mengatur koneksi atau mengimpor data pada instalasi baru. [Dokumentasi database](DATABASE.md)
@@ -35,7 +35,7 @@ Akun ini untuk pengembangan dan pengujian. Kredensial tidak ditampilkan pada hal
 
 ## Hasil pengujian
 
-Pengujian HTTP menggunakan Apache XAMPP, PHP 8.2.12, dan MariaDB 10.4.32 pada database `db_tenantcare`.
+Pengujian HTTP menggunakan Apache XAMPP, PHP 8.2.12, dan MariaDB 10.4.32 pada database `selahuni`.
 
 | Skenario | Status | Hasil |
 | --- | --- | --- |

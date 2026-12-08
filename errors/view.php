@@ -18,18 +18,18 @@ header('Cache-Control: no-store');
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= $kodeError ?> · <?= e($judulError) ?> | SelaHuni</title>
-    <link rel="icon" href="<?= e(urlTenantCare('assets/icons/selahuni.svg')) ?>" type="image/svg+xml">
-    <link rel="stylesheet" href="<?= e(urlTenantCare('assets/css/login.css')) ?>">
+    <link rel="icon" href="<?= e(urlSelaHuni('assets/icons/selahuni.svg')) ?>" type="image/svg+xml">
+    <link rel="stylesheet" href="<?= e(urlSelaHuni('assets/css/login.css')) ?>">
 </head>
 <body>
     <main class="auth-card">
-        <img src="<?= e(urlTenantCare('assets/icons/selahuni.svg')) ?>" width="40" height="40" alt="">
+        <img src="<?= e(urlSelaHuni('assets/icons/selahuni.svg')) ?>" width="40" height="40" alt="">
         <p class="brand">SelaHuni</p>
         <h1><?= $kodeError ?> · <?= e($judulError) ?></h1>
         <p><?= e($pesanError) ?></p>
-        <p><a href="<?= e(urlTenantCare()) ?>">Kembali ke SelaHuni</a></p>
+        <p><a href="<?= e(urlSelaHuni()) ?>">Kembali ke SelaHuni</a></p>
         <?php if (isset($_SESSION['pengguna']) && function_exists('tokenCsrf')): ?>
-            <form method="post" action="<?= e(urlTenantCare('logout.php')) ?>">
+            <form method="post" action="<?= e(urlSelaHuni('logout.php')) ?>">
                 <input type="hidden" name="csrf" value="<?= e(tokenCsrf()) ?>">
                 <button class="primary" type="submit">Keluar</button>
             </form>

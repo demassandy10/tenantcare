@@ -5,8 +5,8 @@ require_once __DIR__ . '/includes/auth.php';
 require_once __DIR__ . '/includes/csrf.php';
 require_once __DIR__ . '/includes/rbac.php';
 
-define('TENANTCARE_KATEGORI', true);
-define('TENANTCARE_DASHBOARD', true);
+define('SELAHUNI_KATEGORI', true);
+define('SELAHUNI_DASHBOARD', true);
 require_once __DIR__ . '/modules/kategori/data.php';
 require_once __DIR__ . '/includes/layout.php';
 require_once __DIR__ . '/modules/kategori/view.php';

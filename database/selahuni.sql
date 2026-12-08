@@ -1,7 +1,7 @@
 -- Instalasi awal. Impor sekali ke database baru atau kosong.
-CREATE DATABASE IF NOT EXISTS db_tenantcare
+CREATE DATABASE IF NOT EXISTS selahuni
     CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE db_tenantcare;
+USE selahuni;
 
 CREATE TABLE roles (
     id_role INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
@@ -141,7 +141,7 @@ CREATE TABLE log_aktivitas (
 START TRANSACTION;
 
 INSERT INTO roles (id_role, nama_role, deskripsi) VALUES
-    (1, 'Administrator', 'Mengelola sistem TenantCare'),
+    (1, 'Administrator', 'Mengelola sistem SelaHuni'),
     (2, 'Petugas', 'Menangani pengaduan yang ditugaskan'),
     (3, 'Tenant', 'Melaporkan dan memantau pengaduan sendiri');
 
@@ -228,12 +228,12 @@ INSERT INTO unit (id_unit, nomor_unit, lantai, blok, keterangan) VALUES
     (5, 'C-601', 6, 'C', NULL);
 
 INSERT INTO users (id_user, id_role, id_unit, nama_lengkap, username, email, password) VALUES
-    (1, 1, NULL, 'Rani Wibowo', 'admin', 'admin@tenantcare.example', '$2y$10$v6NWCqUhqZotxOjYlWcwPuZPYKVDglec4AY3Cbeuiv99cxdXOo5Zy'),
-    (2, 2, NULL, 'Dimas Pratama', 'petugas', 'petugas@tenantcare.example', '$2y$10$IHQUZYThJxqjLhyQzVao1Oywpl09s4of4Ay9SG8c.zjccnloDf8MW'),
-    (3, 2, NULL, 'Sari Lestari', 'petugas2', 'petugas2@tenantcare.example', '$2y$10$7qae7qOemXs2e58FJtEFSO0EfMCzHY9onx1RcpPwjhN.2fGyWF0yO'),
-    (4, 3, 1, 'Andi Nugraha', 'tenant', 'tenant@tenantcare.example', '$2y$10$POSLE4j2kdSaZNqTlYfbqu3N8mnFmbDJVR.e8ZJSFEbztXKBv2R.2'),
-    (5, 3, 2, 'Maya Putri', 'tenant2', 'tenant2@tenantcare.example', '$2y$10$bfFfypBKOb1I/iGxwB7CuuDPUg7nejMhONKxnwmVLjungnara44XS'),
-    (6, 3, 3, 'Rizky Hidayat', 'tenant3', 'tenant3@tenantcare.example', '$2y$10$cRcjZ522tXR.qUI9as6IzeFT5xyqW/nenI3Zg4sakvFsVKdQZCcKa');
+    (1, 1, NULL, 'Rani Wibowo', 'admin', 'admin@selahuni.example', '$2y$10$v6NWCqUhqZotxOjYlWcwPuZPYKVDglec4AY3Cbeuiv99cxdXOo5Zy'),
+    (2, 2, NULL, 'Dimas Pratama', 'petugas', 'petugas@selahuni.example', '$2y$10$IHQUZYThJxqjLhyQzVao1Oywpl09s4of4Ay9SG8c.zjccnloDf8MW'),
+    (3, 2, NULL, 'Sari Lestari', 'petugas2', 'petugas2@selahuni.example', '$2y$10$7qae7qOemXs2e58FJtEFSO0EfMCzHY9onx1RcpPwjhN.2fGyWF0yO'),
+    (4, 3, 1, 'Andi Nugraha', 'tenant', 'tenant@selahuni.example', '$2y$10$POSLE4j2kdSaZNqTlYfbqu3N8mnFmbDJVR.e8ZJSFEbztXKBv2R.2'),
+    (5, 3, 2, 'Maya Putri', 'tenant2', 'tenant2@selahuni.example', '$2y$10$bfFfypBKOb1I/iGxwB7CuuDPUg7nejMhONKxnwmVLjungnara44XS'),
+    (6, 3, 3, 'Rizky Hidayat', 'tenant3', 'tenant3@selahuni.example', '$2y$10$cRcjZ522tXR.qUI9as6IzeFT5xyqW/nenI3Zg4sakvFsVKdQZCcKa');
 
 INSERT INTO kategori (id_kategori, nama_kategori, deskripsi) VALUES
     (1, 'Listrik', 'Penerangan dan pasokan listrik'),

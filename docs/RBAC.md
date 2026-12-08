@@ -1,4 +1,4 @@
-# Kontrol akses TenantCare
+# Kontrol akses SelaHuni
 
 Administrator dapat mengelola role dan permission melalui **Manajemen Role** dan **Hak Akses**. [Panduan RBAC Dinamis](RBAC_DINAMIS.md)
 

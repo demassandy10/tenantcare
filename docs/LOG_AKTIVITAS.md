@@ -1,6 +1,6 @@
-# Log Aktivitas TenantCare
+# Log Aktivitas SelaHuni
 
-Buka **Log Aktivitas** di sidebar atau `http://localhost/tenantcare/aktivitas.php`. Halaman daftar dan detail memerlukan `log.view`. Cari nama atau deskripsi, atau filter pengguna, modul, jenis aktivitas, dan tanggal. Urutan terbaru memakai waktu dan ID log. Tabel menampilkan 20 aktivitas per halaman. Statistik total, hari ini, bulan ini, dan jumlah pelaku yang tercatat memakai seluruh log. Waktu tampil dalam WIB.
+Buka **Log Aktivitas** di sidebar atau `http://localhost/selahuni/aktivitas.php`. Halaman daftar dan detail memerlukan `log.view`. Cari nama atau deskripsi, atau filter pengguna, modul, jenis aktivitas, dan tanggal. Urutan terbaru memakai waktu dan ID log. Tabel menampilkan 20 aktivitas per halaman. Statistik total, hari ini, bulan ini, dan jumlah pelaku yang tercatat memakai seluruh log. Waktu tampil dalam WIB.
 
 ## Struktur dan perlindungan
 

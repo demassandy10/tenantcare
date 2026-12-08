@@ -5,8 +5,8 @@ require_once __DIR__ . '/includes/auth.php';
 require_once __DIR__ . '/includes/csrf.php';
 require_once __DIR__ . '/includes/rbac.php';
 
-define('TENANTCARE_DASHBOARD', true);
-define('TENANTCARE_RBAC_MANAGE', true);
+define('SELAHUNI_DASHBOARD', true);
+define('SELAHUNI_RBAC_MANAGE', true);
 require_once __DIR__ . '/includes/layout.php';
 require_once __DIR__ . '/modules/roles/data.php';
 require_once __DIR__ . '/modules/roles/view.php';

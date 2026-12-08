@@ -1,8 +1,8 @@
-# CRUD Pengaduan TenantCare
+# CRUD Pengaduan SelaHuni
 
 ## Cara menggunakan
 
-Nyalakan Apache dan MySQL di XAMPP, lalu masuk melalui `http://localhost/tenantcare/`. Ketiga daftar memakai `http://localhost/tenantcare/pengaduan.php` dengan cakupan berbeda. Tenant memilih **Buat Pengaduan** atau membuka `pengaduan.php?aksi=create`, mengisi kategori, judul, deskripsi dan prioritas, lalu kembali ke **Pengaduan Saya** setelah menyimpan.
+Nyalakan Apache dan MySQL di XAMPP, lalu masuk melalui `http://localhost/selahuni/`. Ketiga daftar memakai `http://localhost/selahuni/pengaduan.php` dengan cakupan berbeda. Tenant memilih **Buat Pengaduan** atau membuka `pengaduan.php?aksi=create`, mengisi kategori, judul, deskripsi dan prioritas, lalu kembali ke **Pengaduan Saya** setelah menyimpan.
 
 | Role bawaan | Daftar dan detail | Tindakan |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ Izin tindakan memakai `pengaduan.create`, `pengaduan.read`, `pengaduan.update`, 
 - `modules/pengaduan/view.php` merender daftar, detail, formulir, indikator status, dan konfirmasi melalui layout bersama.
 - `pengaduan` terhubung ke `users` sebagai pelapor dan petugas, ke `unit` dan `kategori`, serta ke `tanggapan`. `log_aktivitas` mencatat tindakan pelaku.
 
-Dashboard, detail unit, dan statistik kategori membaca langsung dari `db_tenantcare`. Pengajuan dan penghapusan memengaruhi statistik serta daftar terbaru pada permintaan berikutnya. Penugasan, tanggapan, dan perubahan status tersedia melalui [alur penanganan Tahap 9](PENANGANAN_PENGADUAN.md).
+Dashboard, detail unit, dan statistik kategori membaca langsung dari `selahuni`. Pengajuan dan penghapusan memengaruhi statistik serta daftar terbaru pada permintaan berikutnya. Penugasan, tanggapan, dan perubahan status tersedia melalui [alur penanganan Tahap 9](PENANGANAN_PENGADUAN.md).
 
 ## Hasil pengujian
 

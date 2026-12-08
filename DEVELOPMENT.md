@@ -1,4 +1,4 @@
-# Roadmap Pengembangan TenantCare
+# Roadmap Pengembangan SelaHuni
 
 ## Tahap 1 — Inisialisasi proyek dan struktur folder
 
@@ -16,13 +16,13 @@
 - [x] Mengimpor SQL ke MariaDB 10.4.32 lokal dan memeriksa tipe serta aturan foreign key.
 - [x] Memeriksa koneksi PDO, data demo, keenam hash password, dan pemetaan izin ketiga role.
 - [x] Menguji operasi CRUD pada empat tabel utama dan penolakan penghapusan data yang masih dirujuk.
-- [x] Menetapkan `tenantcare` sebagai database proyek di XAMPP. Ekspor struktur dan data dari `db_tenantcare` dan `tenantcare` identik setelah penyalinan. Database lama tetap tersedia.
+- [x] Menyalin database aktif ke `selahuni` di XAMPP. Ekspor struktur dan data identik setelah penyalinan. Database sebelumnya disimpan sebagai cadangan.
 - [x] Memverifikasi ulang koneksi PDO dan query SELECT pada MariaDB 10.4.32 di port 3306. Terbaca 9 tabel, 11 foreign key, 6 pengguna, 3 role, 29 permission, dan 42 pasangan role-permission. Enam akun demo lolos `password_verify()`.
 - [x] Memastikan halaman awal merespons HTTP 200 melalui Apache XAMPP.
 
 ## Tahap 3 — Login, logout, session, dan autentikasi
 
-- [x] Memverifikasi koneksi PDO dan hash akun demo pada `db_tenantcare` di XAMPP, sesuai spesifikasi Tahap 3.
+- [x] Memverifikasi koneksi PDO dan hash akun demo pada `selahuni` di XAMPP, sesuai spesifikasi Tahap 3.
 - [x] Membuat halaman login, dashboard sementara, dan logout POST dengan CSRF.
 - [x] Memeriksa role dan status akun dari database, rotasi ID sesi, batas 30 menit, dan pembatasan percobaan login.
 - [x] Menguji alur HTTP pada Apache XAMPP dan pencatatan login serta logout di MariaDB.

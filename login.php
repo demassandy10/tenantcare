@@ -7,7 +7,7 @@ require_once __DIR__ . '/includes/csrf.php';
 $config = require __DIR__ . '/config/app.php';
 $identitas = '';
 $pesan = null;
-$passwordBerubah = ($_COOKIE['TENANTCARE_PASSWORD_NOTICE'] ?? null) === '1';
+$passwordBerubah = ($_COOKIE['SELAHUNI_PASSWORD_NOTICE'] ?? null) === '1';
 if ($passwordBerubah) {
     cookiePemberitahuanPassword(false);
 }
@@ -52,7 +52,7 @@ try {
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Masuk | <?= e($config['name']) ?></title>
-    <link rel="icon" href="<?= e(urlTenantCare('assets/icons/selahuni.svg')) ?>" type="image/svg+xml">
+    <link rel="icon" href="<?= e(urlSelaHuni('assets/icons/selahuni.svg')) ?>" type="image/svg+xml">
     <link rel="stylesheet" href="assets/css/login.css">
     <link rel="stylesheet" href="assets/css/style.css">
     <script src="assets/js/login.js" defer></script>

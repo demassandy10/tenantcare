@@ -19,7 +19,7 @@ try {
     $pengguna = wajibMasuk();
     catatAutentikasi(koneksiDatabase(), (int) $pengguna['id_user'], 'Logout berhasil');
 } catch (Throwable) {
-    error_log('TenantCare: aktivitas logout tidak dapat dicatat.');
+    error_log('SelaHuni: aktivitas logout tidak dapat dicatat.');
 } finally {
     if (session_status() === PHP_SESSION_ACTIVE) {
         akhiriSesi();

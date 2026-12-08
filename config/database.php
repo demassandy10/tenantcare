@@ -5,7 +5,7 @@ require_once __DIR__ . '/runtime.php';
 
 function koneksiDatabase(): PDO
 {
-    $runtime = pengaturanTenantCare();
+    $runtime = pengaturanSelaHuni();
     $local = $runtime['environment'] === 'local';
     $config = $local ? require __DIR__ . '/database.example.php' : [];
     $configLokal = __DIR__ . '/database.local.php';
@@ -15,7 +15,7 @@ function koneksiDatabase(): PDO
     }
     $config = array_replace($config, $runtime['database']);
     foreach (['host', 'port', 'database', 'username', 'password'] as $key) {
-        $config[$key] = envTenantCare('TENANTCARE_DB_' . strtoupper($key), (string) ($config[$key] ?? ''));
+        $config[$key] = envSelaHuni('SELAHUNI_DB_' . strtoupper($key), (string) ($config[$key] ?? ''));
     }
     $port = filter_var($config['port'], FILTER_VALIDATE_INT, ['options' => ['min_range'=>1, 'max_range'=>65535]]);
     if ($port === false || !preg_match('/\A[A-Za-z0-9_.:\[\]-]+\z/', $config['host'])

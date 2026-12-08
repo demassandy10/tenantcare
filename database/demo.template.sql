@@ -9,12 +9,12 @@ INSERT INTO unit (id_unit, nomor_unit, lantai, blok, keterangan) VALUES
     (5, 'C-601', 6, 'C', NULL);
 
 INSERT INTO users (id_user, id_role, id_unit, nama_lengkap, username, email, password) VALUES
-    (1, 1, NULL, 'Rani Wibowo', 'admin', 'admin@tenantcare.example', '__HASH_DEMO_1__'),
-    (2, 2, NULL, 'Dimas Pratama', 'petugas', 'petugas@tenantcare.example', '__HASH_DEMO_2__'),
-    (3, 2, NULL, 'Sari Lestari', 'petugas2', 'petugas2@tenantcare.example', '__HASH_DEMO_3__'),
-    (4, 3, 1, 'Andi Nugraha', 'tenant', 'tenant@tenantcare.example', '__HASH_DEMO_4__'),
-    (5, 3, 2, 'Maya Putri', 'tenant2', 'tenant2@tenantcare.example', '__HASH_DEMO_5__'),
-    (6, 3, 3, 'Rizky Hidayat', 'tenant3', 'tenant3@tenantcare.example', '__HASH_DEMO_6__');
+    (1, 1, NULL, 'Rani Wibowo', 'admin', 'admin@selahuni.example', '__HASH_DEMO_1__'),
+    (2, 2, NULL, 'Dimas Pratama', 'petugas', 'petugas@selahuni.example', '__HASH_DEMO_2__'),
+    (3, 2, NULL, 'Sari Lestari', 'petugas2', 'petugas2@selahuni.example', '__HASH_DEMO_3__'),
+    (4, 3, 1, 'Andi Nugraha', 'tenant', 'tenant@selahuni.example', '__HASH_DEMO_4__'),
+    (5, 3, 2, 'Maya Putri', 'tenant2', 'tenant2@selahuni.example', '__HASH_DEMO_5__'),
+    (6, 3, 3, 'Rizky Hidayat', 'tenant3', 'tenant3@selahuni.example', '__HASH_DEMO_6__');
 
 INSERT INTO kategori (id_kategori, nama_kategori, deskripsi) VALUES
     (1, 'Listrik', 'Penerangan dan pasokan listrik'),

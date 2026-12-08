@@ -1,8 +1,8 @@
-# Laporan Pengaduan TenantCare
+# Laporan Pengaduan SelaHuni
 
 ## Cara menggunakan
 
-Buka **Laporan Pengaduan** dari dashboard atau `http://localhost/tenantcare/laporan.php`. Laporan awal memakai bulan berjalan di Asia/Jakarta. Pilih Hari ini, Minggu ini, Bulan ini, Bulan lalu, Semua periode, atau Rentang tanggal. Minggu dihitung dari Senin sampai Minggu. Tanggal akhir mencakup seluruh hari.
+Buka **Laporan Pengaduan** dari dashboard atau `http://localhost/selahuni/laporan.php`. Laporan awal memakai bulan berjalan di Asia/Jakarta. Pilih Hari ini, Minggu ini, Bulan ini, Bulan lalu, Semua periode, atau Rentang tanggal. Minggu dihitung dari Senin sampai Minggu. Tanggal akhir mencakup seluruh hari.
 
 Filter mencakup kategori, status, prioritas, petugas, blok, unit, dan pencarian kode atau judul. Tabel memuat 10 baris per halaman dan dapat diurutkan dari terbaru atau terlama. **Detail** membuka pengaduan yang sudah ada.
 
@@ -22,7 +22,7 @@ Filter mencakup kategori, status, prioritas, petugas, blok, unit, dan pencarian 
 
 ## Struktur file
 
-`laporan.php` memeriksa sesi, izin dan metode, lalu mengarahkan ke laporan, cetak, atau CSV. `modules/laporan/data.php` berbagi sumber query untuk tabel, statistik, grafik, dan ringkasan petugas. `modules/laporan/view.php` merender tampilan. `assets/css/laporan.css`, `assets/css/print.css`, dan `assets/js/laporan.js` menangani gaya dan dialog cetak. Data berasal dari `db_tenantcare` tanpa tabel baru.
+`laporan.php` memeriksa sesi, izin dan metode, lalu mengarahkan ke laporan, cetak, atau CSV. `modules/laporan/data.php` berbagi sumber query untuk tabel, statistik, grafik, dan ringkasan petugas. `modules/laporan/view.php` merender tampilan. `assets/css/laporan.css`, `assets/css/print.css`, dan `assets/js/laporan.js` menangani gaya dan dialog cetak. Data berasal dari `selahuni` tanpa tabel baru.
 
 ## Hasil pengujian
 

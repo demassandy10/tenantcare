@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-if (!defined('TENANTCARE_LOG')) {
+if (!defined('SELAHUNI_LOG')) {
     http_response_code(403);
     exit;
 }

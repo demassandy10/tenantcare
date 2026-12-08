@@ -4,7 +4,7 @@ declare(strict_types=1);
 return [
     'host' => 'localhost',
     'port' => 3306,
-    'database' => 'db_tenantcare',
+    'database' => 'selahuni',
     'username' => 'root',
     'password' => '',
 ];

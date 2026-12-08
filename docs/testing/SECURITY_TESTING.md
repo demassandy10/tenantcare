@@ -1,6 +1,6 @@
 # Security Testing
 
-Pengujian defensif terbatas di TenantCare localhost. Data uji tidak memuat payload eksploitasi.
+Pengujian defensif terbatas di SelaHuni localhost. Data uji tidak memuat payload eksploitasi.
 
 | Area | Hasil |
 | --- | --- |

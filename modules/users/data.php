@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 require_once __DIR__ . '/../../includes/validasi-akun.php';
 
-if (!defined('TENANTCARE_USERS')) {
+if (!defined('SELAHUNI_USERS')) {
     http_response_code(403);
     exit;
 }

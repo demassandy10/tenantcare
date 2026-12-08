@@ -89,7 +89,7 @@ function cookiePemberitahuanPassword(bool $aktif): void
     $opsi = session_get_cookie_params();
     unset($opsi['lifetime']);
     $opsi['expires'] = time() + ($aktif ? 90 : -3600);
-    setcookie('TENANTCARE_PASSWORD_NOTICE', $aktif ? '1' : '', $opsi);
+    setcookie('SELAHUNI_PASSWORD_NOTICE', $aktif ? '1' : '', $opsi);
 }
 
 function prosesMasuk(string $identitas, string $password): ?string

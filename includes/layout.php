@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-if (!defined('TENANTCARE_DASHBOARD')) {
+if (!defined('SELAHUNI_DASHBOARD')) {
     http_response_code(403);
     exit;
 }
@@ -24,7 +24,7 @@ function renderLayout(
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title><?= e($judul) ?> | <?= e($config['name']) ?></title>
-        <link rel="icon" href="<?= e(urlTenantCare('assets/icons/selahuni.svg')) ?>" type="image/svg+xml">
+        <link rel="icon" href="<?= e(urlSelaHuni('assets/icons/selahuni.svg')) ?>" type="image/svg+xml">
         <link rel="stylesheet" href="assets/css/dashboard.css">
         <script src="assets/js/dashboard.js" defer></script>
         <?php if (in_array($bagian, ['users', 'unit', 'kategori', 'pengaduan', 'buat-pengaduan', 'riwayat-pengaduan', 'roles', 'permissions', 'laporan', 'aktivitas', 'profil'], true)): ?>

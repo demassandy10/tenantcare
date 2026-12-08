@@ -1,10 +1,10 @@
-# Manajemen Pengguna TenantCare
+# Manajemen Pengguna SelaHuni
 
 ## Cara menggunakan
 
 1. Nyalakan Apache dan MySQL di XAMPP.
-2. Buka `http://localhost/tenantcare/` dan masuk dengan akun Administrator.
-3. Pilih **Data Pengguna** di sidebar atau buka `http://localhost/tenantcare/users.php`.
+2. Buka `http://localhost/selahuni/` dan masuk dengan akun Administrator.
+3. Pilih **Data Pengguna** di sidebar atau buka `http://localhost/selahuni/users.php`.
 4. Gunakan **Tambah Pengguna**, **Detail**, **Edit**, atau **Hapus** sesuai kebutuhan. Pencarian menerima nama, username, atau email. Filter role dan status dapat digabungkan. Daftar menampilkan hingga 10 akun per halaman.
 
 ## Operasi dan izin
@@ -33,7 +33,7 @@ Keempat izin awal dimiliki Administrator. Server memeriksa izin pada setiap rute
 - `modules/users/view.php` merender daftar, detail, formulir, dan konfirmasi.
 - `assets/css/users.css` mengatur tampilan. `assets/js/users.js` mengatur pemilihan unit Tenant. Dialog hapus memakai `assets/js/konfirmasi-hapus.js` bersama Data Unit Hunian.
 
-Modul menggunakan `users`, `roles`, `role_permissions`, `permissions`, `unit`, `pengaduan`, `tanggapan`, dan `log_aktivitas` pada `db_tenantcare`. Tidak diperlukan perubahan skema.
+Modul menggunakan `users`, `roles`, `role_permissions`, `permissions`, `unit`, `pengaduan`, `tanggapan`, dan `log_aktivitas` pada `selahuni`. Tidak diperlukan perubahan skema.
 
 ## Hasil pengujian
 

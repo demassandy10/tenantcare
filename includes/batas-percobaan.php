@@ -8,7 +8,7 @@ final class PercobaanDibatasi extends RuntimeException
 function denganBatasPercobaan(string $jenis, string $kunci, int $maks, int $jendela, callable $aksi): mixed
 {
     $bucket = substr(hash('sha256', $kunci), 0, 2);
-    $lokasi = sys_get_temp_dir() . DIRECTORY_SEPARATOR . 'tenantcare-'
+    $lokasi = sys_get_temp_dir() . DIRECTORY_SEPARATOR . 'selahuni-'
         . substr(hash('sha256', __DIR__), 0, 16) . '-' . $jenis . $bucket . '.limit';
     $file = fopen($lokasi, 'c+b');
     if ($file === false) {
